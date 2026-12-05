@@ -180,7 +180,7 @@ export default function DocsClient() {
           </button>
 
           <a
-            href="https://github.com/simplifaisoul/osiris"
+            href="https://github.com/areimel/osiris-logistics"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub repository"
@@ -375,7 +375,7 @@ print(len(data["commercial_flights"]), "commercial")`,
 
           <Section id="self-hosting" eyebrow="Guide" title="Self-Hosting">
             <p>OSIRIS needs Node 20+ and no database. A local instance is three commands:</p>
-            <Pre label="Local development" lang="bash">{`git clone https://github.com/simplifaisoul/osiris.git
+            <Pre label="Local development" lang="bash">{`git clone https://github.com/areimel/osiris-logistics.git
 cd osiris
 npm install
 npm run dev        # http://localhost:3000`}</Pre>
@@ -730,10 +730,8 @@ mcp_servers:
           {/* Footer */}
           <footer className="border-t border-white/[0.06] pt-6 pb-16 flex flex-wrap items-center gap-x-5 gap-y-2 text-[10px] font-mono text-[var(--text-muted)]">
             {[
-              { href: 'https://github.com/simplifaisoul/osiris', label: 'GitHub' },
-              { href: 'https://discord.gg/EPaFD5FFKf', label: 'Discord' },
-              { href: 'https://x.com/soulsimplifai', label: 'X' },
-              { href: 'https://github.com/simplifaisoul/osiris/issues', label: 'Report an issue' },
+              { href: 'https://github.com/areimel/osiris-logistics', label: 'GitHub' },
+              { href: 'https://github.com/areimel/osiris-logistics/issues', label: 'Report an issue' },
             ].map(l => (
               <a
                 key={l.label}

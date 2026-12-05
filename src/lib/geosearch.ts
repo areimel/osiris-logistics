@@ -31,7 +31,7 @@ const WIKIPEDIA = 'https://en.wikipedia.org/w/api.php';
 const WIKIDATA = 'https://www.wikidata.org/w/api.php';
 
 /** Wikimedia asks browser code to say who is calling, in this header. */
-const API_USER_AGENT = 'OSIRIS place search (https://github.com/simplifaisoul/osiris)';
+const API_USER_AGENT = 'OSIRIS place search (https://github.com/areimel/osiris-logistics)';
 
 /** Both answer type-ahead in well under a second; past this, the built-in list answers. */
 const TIMEOUT_MS = 4_000;
